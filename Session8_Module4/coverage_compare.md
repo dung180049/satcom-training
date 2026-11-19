@@ -1,10 +1,11 @@
-### 1. Single Satellite (Session 4) vs. Walker-Delta Constellation (Session 8)
+### 1. Walker-Delta Constellation
 
-|            Configuration           |Orbital Planes|Total Satellites|Coverage % over Hanoi (`Min_e = 10°`)|
-|**Session 4: Single LEO Satellite** |      1       |       1        |               **0.0%**              |
-|**Session 8: Reduced Constellation**|      6       |       6        |               **11.4%**             |
-|**Session 8: Baseline Walker-Delta**|      6       |       24       |               **39.9%**             |
-|**Session 8: Dense Walker-Delta**   |      6       |       38       |               **72.6%**             |
+|Orbital Planes|Total Satellites|Coverage % over Hanoi (`Min_e = 10°`)|
+|      6       |       6        |               **11.4%**             |
+|      6       |       24       |               **39.9%**             |
+|      6       |       36       |               **51.2%**             |
+|      7       |       42       |               **72.0%**             |
+|      8       |       48       |               **73.1%**             |
 
 
 ### Deliverables 2. Why Adding Both Satellites and Orbital Planes Fixes the Coverage Problem
