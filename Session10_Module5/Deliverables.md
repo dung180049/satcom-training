@@ -5,7 +5,7 @@ Higher frequency bands suffer from larger absolute Doppler shifts because the fr
 
 ### 2. doppler_pass.m
 
-I’m not sure why no graph is being plotted.
+The resulting curve exhibits a steep "S-shape," swinging rapidly from a high positive frequency offset to a deep negative offset over the course of a few minutes. It crosses exactly zero at the point of closest approach (when the satellite is directly overhead) because at that precise instant, the satellite's motion is purely tangential to the ground station; the relative radial velocity between the transmitter and receiver is zero, meaning no waves are being compressed or stretched
 
 ### 3. GEO vs LEO broadband
 
